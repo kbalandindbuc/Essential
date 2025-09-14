@@ -1,4 +1,4 @@
-# OctoEdit
+# memory
 
 A Chrome Extension that adds a new tab to the comment edit area in GitHub, providing Markdown syntax highlighting and tabbing behavior.
 
@@ -8,7 +8,7 @@ _Huge_ thanks to [CodeMirror](https://codemirror.net/) and [Marijn Haverbeke](ht
 
 ## Install
 
-- [Chrome Store](https://chrome.google.com/webstore/detail/octoedit/ecnglinljpjkbgmdpeiglonddahpbkeb)
+- [Chrome Store](https://chrome.google.com/webstore/detail/memory/ecnglinljpjkbgmdpeiglonddahpbkeb)
 
 ## Features
 
