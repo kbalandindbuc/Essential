@@ -1,4 +1,4 @@
-# modusGraph
+# Essential
 
 A Chrome Extension that adds a new tab to the comment edit area in GitHub, providing Markdown syntax highlighting and tabbing behavior.
 
